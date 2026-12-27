@@ -59,7 +59,7 @@ To reproduce, put your own CSV (`question, option_a–d, answer_key, topic`) and
 
 ## My role
 
-AdmitIQ was a group project. I built the whole model part shown here: data preparation, fine-tuning, the retake-question logic and the serving endpoint. The rest of the platform (the web app) was built by my teammates. I developed this with AI coding assistants (Claude) and reviewed and ran the code myself.
+AdmitIQ was a group project. I built the whole model part shown here: data preparation, fine-tuning, the retake-question logic and the serving endpoint.I developed this with AI coding assistants (Claude) and reviewed and ran the code myself.
 
 ## Author
 
